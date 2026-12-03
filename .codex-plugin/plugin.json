@@ -1,0 +1,37 @@
+{
+  "name": "humanize",
+  "version": "0.1.0",
+  "description": "Rewrite stiff or formulaic prose into natural writing without changing its meaning.",
+  "author": {
+    "name": "Humanize contributors"
+  },
+  "repository": "https://github.com/luyu7952-beep/humanize",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "editing",
+    "natural language",
+    "plain language",
+    "codex skill",
+    "中文写作"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Humanize",
+    "shortDescription": "Make stiff drafts sound naturally written",
+    "longDescription": "A Codex skill for editing formulaic, translated, or AI-sounding drafts into clear natural prose while preserving facts, tone, citations, and requested formatting.",
+    "developerName": "Humanize contributors",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use humanize to make this draft sound natural while preserving its meaning and facts.",
+      "Use humanize to audit this text for formulaic phrasing and propose a cleaner rewrite."
+    ],
+    "brandColor": "#D97757",
+    "composerIcon": "./assets/humanize.svg",
+    "logo": "./assets/humanize.svg"
+  }
+}
